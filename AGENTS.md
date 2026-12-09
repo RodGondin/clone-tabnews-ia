@@ -21,6 +21,7 @@ npm install     # instala as dependências
 npm run dev     # servidor de desenvolvimento em http://localhost:3000
 npm run build   # build de produção
 npm run start   # servidor de produção (precisa do build antes)
+npm test        # faz o build, sobe o servidor, roda os testes (Vitest) e desliga o servidor
 ```
 
 ## Convenções
