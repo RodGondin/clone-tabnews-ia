@@ -12,7 +12,7 @@ export async function GET() {
     atualizado_em: new Date().toISOString(),
     dependencias: {
       banco_de_dados: {
-        versao: "18.0", // errado de propósito
+        versao: versao.rows[0].server_version,
         max_conexoes: Number(maxConexoes.rows[0].max_connections),
         conexoes_abertas: conexoesAbertas.rows[0].total,
       },
