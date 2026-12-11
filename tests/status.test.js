@@ -16,3 +16,7 @@ test("GET /api/v1/status retorna a data atual e os dados do banco", async () => 
   expect(bancoDeDados.max_conexoes).toBe(100);
   expect(bancoDeDados.conexoes_abertas).toBe(1);
 });
+
+test("teste sem expect, de propósito", async () => {
+  await fetch(`${endereco}/api/v1/status`);
+});
