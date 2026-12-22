@@ -16,6 +16,9 @@ async function aguardarServidor() {
 }
 
 export default async function iniciarServidor({ provide }) {
+  // `next start` roda em modo produção e não lê o .env.development
+  process.loadEnvFile(".env.development");
+
   const servidor = spawn("npx", ["next", "start", "-p", String(porta)], {
     stdio: "ignore",
     detached: true,
