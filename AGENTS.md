@@ -43,3 +43,6 @@ npm test        # sobe o Postgres, faz o build, sobe o servidor, roda os testes 
 
 - A branch principal é `main`, com remoto em https://github.com/RodGondin/clone-tabnews-ia.
 - Mensagens de commit em pt-BR, no imperativo.
+- Seguir o **GitHub Flow**: nunca commitar direto na `main`; toda mudança passa por uma branch e um pull request.
+- Criar a branch sempre a partir da `main` atualizada (`git switch main && git pull` antes de `git switch -c <branch>`).
+- Depois do merge, apagar a branch local e a remota.
